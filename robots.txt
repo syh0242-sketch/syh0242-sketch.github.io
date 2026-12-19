@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://syh0242-sketch.github.io/sitemap.xml

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>맞춤모자 제작 기술 사양·가이드 | 스마트모자·스마트런 문서 허브</title>
+<meta name="description" content="스마트모자·스마트런 맞춤모자 제작 기술 사양 문서 허브. 54~64cm 6단계 사이즈, 평자수·볼륨자수·전사패치·아플리케, 레이저 컷팅 타공·워싱면·방풍 원단, 6공정 제작 절차와 납기 기준을 정리했습니다.">
+<meta name="robots" content="index, follow">
+<meta name="author" content="스마트모자 · 스마트런 (스마트에프앤씨)">
+<meta name="keywords" content="맞춤모자 제작, 모자 자수, 54~64cm 빅사이즈 모자, 볼륨자수, 레이저 컷팅 타공, 워싱면, 방풍 러닝캡, 스마트모자, 스마트런, 러닝캡 사양">
+<link rel="canonical" href="https://syh0242-sketch.github.io/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="스마트모자·스마트런 제작 기술 문서 허브">
+<meta property="og:title" content="맞춤모자 제작 기술 사양·가이드 | 스마트모자·스마트런 문서 허브">
+<meta property="og:description" content="54~64cm 6단계 사이즈, 자수·후가공, 원단, 제작 공정과 납기 기준을 정리한 맞춤모자 제작 기술 사양 문서.">
+<meta property="og:url" content="https://syh0242-sketch.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="맞춤모자 제작 기술 사양·가이드 | 스마트모자·스마트런 문서 허브">
+<meta name="twitter:description" content="54~64cm 6단계 사이즈, 자수·후가공, 원단, 제작 공정과 납기 기준을 정리한 맞춤모자 제작 기술 사양 문서.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://smartmoja.com/#organization",
+      "name": "스마트모자",
+      "alternateName": ["SMARTMOJA", "스마트런", "SMARTRUN", "스마트에프앤씨"],
+      "url": "https://smartmoja.com/",
+      "telephone": "1661-7256",
+      "email": "smartmoja@naver.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "KR",
+        "addressRegion": "경기도",
+        "addressLocality": "안양시"
+      },
+      "brand": [
+        { "@type": "Brand", "name": "스마트모자" },
+        { "@type": "Brand", "name": "스마트런" }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://syh0242-sketch.github.io/#website",
+      "url": "https://syh0242-sketch.github.io/",
+      "name": "스마트모자·스마트런 맞춤모자 제작 기술 사양·가이드 문서 허브",
+      "inLanguage": "ko-KR",
+      "publisher": { "@id": "https://smartmoja.com/#organization" }
+    },
+    {
+      "@type": "TechArticle",
+      "@id": "https://syh0242-sketch.github.io/#article",
+      "headline": "맞춤모자 제작 기술 사양·가이드 — 스마트모자·스마트런",
+      "description": "스마트모자·스마트런 맞춤모자 제작의 기술 사양 문서. 머리둘레 54~64cm 6단계 사이즈, 평자수·볼륨자수·혼합자수·전사패치·아플리케, 레이저 컷팅 정밀 타공·워싱면·방풍 원단, 6단계 제작 공정과 납기 기준을 정리했다.",
+      "inLanguage": "ko-KR",
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "articleSection": ["개요", "사이즈 사양", "자수·후가공 사양", "원단 사양", "제작 공정·납기", "모자 형태", "스마트런 러닝캡 라인업", "참고 문서", "자주 묻는 기술 질문"],
+      "keywords": "맞춤모자 제작, 모자 자수, 평자수, 볼륨자수, 전사패치, 아플리케, 레이저 컷팅 타공, 워싱면, 방풍, 54~64cm, 빅사이즈 모자, 러닝캡, 스마트모자, 스마트런",
+      "about": [
+        { "@type": "Thing", "name": "맞춤모자 제작" },
+        { "@type": "Thing", "name": "자수 가공" },
+        { "@type": "Thing", "name": "러닝캡" }
+      ],
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://syh0242-sketch.github.io/" },
+      "author": { "@id": "https://smartmoja.com/#organization" },
+      "publisher": { "@id": "https://smartmoja.com/#organization" },
+      "proficiencyLevel": "Beginner"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --ink:#14181f;
+  --ink-2:#3d4654;
+  --muted:#667080;
+  --line:#e3e7ee;
+  --bg:#f6f7fa;
+  --paper:#ffffff;
+  --accent:#1f4fd8;
+  --accent-soft:#eef3ff;
+  --accent-ink:#173a9e;
+  --ok:#0d7a4d;
+  --radius:12px;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+  --sans:"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic","Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.72;-webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--accent);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--accent-ink)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:-.01em}
+.brand .mark{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:9px;background:var(--ink);color:#fff;font-size:13px;font-weight:800;letter-spacing:.04em}
+.brand small{display:block;font-weight:600;color:var(--muted);font-size:12px;line-height:1.3}
+.top-nav{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+.top-nav a{padding:6px 10px;border-radius:8px;font-size:13.5px;font-weight:600;color:var(--ink-2);text-decoration:none}
+.top-nav a:hover{background:var(--accent-soft);color:var(--accent-ink)}
+
+/* hero */
+.hero{padding:44px 0 26px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border:1px solid #d5e0ff;padding:4px 10px;border-radius:999px;letter-spacing:.01em}
+h1{font-size:clamp(28px,4.6vw,42px);line-height:1.24;letter-spacing:-.025em;margin:16px 0 12px;font-weight:800}
+.lede{font-size:clamp(16px,2vw,18.5px);color:var(--ink-2);max-width:760px;margin:0 0 22px}
+.meta-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:22px 0 0}
+.meta-card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px}
+.meta-card .k{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em;text-transform:uppercase}
+.meta-card .v{font-size:15.5px;font-weight:800;letter-spacing:-.01em;margin-top:2px}
+.docfacts{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-top:16px;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:13.5px;color:var(--ink-2) }
+.docfacts span b{color:var(--ink)}
+
+/* toc */
+.toc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin:26px 0 8px}
+.toc h2{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:800}
+.toc ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px 18px;counter-reset:toc}
+.toc li{counter-increment:toc;font-size:14.5px}
+.toc li a{display:flex;gap:8px;text-decoration:none;color:var(--ink-2);padding:3px 0;font-weight:600}
+.toc li a::before{content:counter(toc,decimal-leading-zero);font-family:var(--mono);font-size:12px;color:var(--accent);padding-top:2px}
+.toc li a:hover{color:var(--accent-ink)}
+
+/* sections */
+main{padding-bottom:40px}
+section.doc{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px 22px;margin:18px 0}
+.sec-head{display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:16px}
+.sec-num{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--accent);letter-spacing:.04em}
+h2{font-size:clamp(21px,2.6vw,26px);letter-spacing:-.02em;margin:0;font-weight:800;line-height:1.3}
+h3{font-size:17px;letter-spacing:-.01em;margin:24px 0 8px;font-weight:800}
+h3:first-of-type{margin-top:16px}
+p{margin:0 0 12px}
+.lead{color:var(--ink-2)}
+.note{font-size:13.5px;color:var(--muted);margin-top:8px}
+.keybox{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 8px 8px 0;padding:12px 16px;margin:14px 0 18px;font-size:15px;color:var(--ink)}
+.keybox b{font-weight:800}
+
+/* tables */
+.table-scroll{overflow-x:auto;margin:12px 0 10px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:14.5px;line-height:1.6}
+caption{caption-side:top;text-align:left;font-size:13px;color:var(--muted);padding:8px 12px 6px;font-weight:600}
+th,td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{background:#f1f4f9;font-size:13px;font-weight:800;color:var(--ink-2);letter-spacing:.01em;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:nth-child(even) td{background:#fbfcfe}
+td strong{font-weight:800}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-ink);border:1px solid #d5e0ff;white-space:nowrap}
+.tag.warn{background:#fff4e5;color:#8a4a00;border-color:#ffd9a8}
+
+/* cards / lists */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 6px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:#fbfcfe;display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--ink)}
+.card:hover{border-color:#b9c9f5;background:var(--accent-soft)}
+.card .t{font-weight:800;font-size:15.5px;display:flex;align-items:center;gap:6px}
+.card .t::after{content:"↗";font-size:12px;color:var(--accent);font-weight:700}
+.card .u{font-family:var(--mono);font-size:11.5px;color:var(--muted);word-break:break-all}
+.card .d{font-size:13.5px;color:var(--ink-2)}
+ul.doc-list{margin:6px 0 14px;padding-left:20px}
+ul.doc-list li{margin-bottom:6px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 14px;padding:0;list-style:none}
+.steps li{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:#fbfcfe}
+.steps .s{font-family:var(--mono);font-size:11.5px;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.steps .h{font-weight:800;font-size:14.5px;margin:2px 0 2px}
+.steps .d{font-size:13.5px;color:var(--ink-2);line-height:1.55}
+
+/* faq */
+details.faq{border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:8px 0;background:#fbfcfe}
+details.faq summary{cursor:pointer;font-weight:800;font-size:15px;list-style:none;display:flex;gap:8px}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{content:"Q";font-family:var(--mono);color:var(--accent);font-weight:700}
+details.faq p{margin:8px 0 0;color:var(--ink-2);font-size:14.5px}
+
+/* english */
+section.en{background:#10141c;color:#dfe5f0;border-color:#10141c}
+section.en .sec-num{color:#8fb0ff}
+section.en h2{color:#fff}
+section.en .sec-head{border-color:#2a3242}
+section.en p{color:#c3ccdc}
+section.en .en-note{border-left:3px solid #4d6fdc;padding:8px 14px;background:#171d29;border-radius:0 8px 8px 0;font-size:14px}
+
+/* footer */
+.site-footer{border-top:1px solid var(--line);background:var(--paper);padding:26px 0 34px;font-size:13.5px;color:var(--muted)}
+.site-footer .row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.site-footer strong{color:var(--ink)}
+.site-footer a{color:var(--ink-2)}
+.fine{margin-top:10px;font-size:12.5px;line-height:1.7}
+
+/* responsive */
+@media (max-width:860px){
+  .meta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toc ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .top-nav{display:none}
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  .hero{padding:28px 0 14px}
+  section.doc{padding:20px 16px 18px}
+  .toc ol{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  h2{font-size:20px}
+}
+@media print{
+  .site-header,.toc{display:none}
+  body{background:#fff}
+  section.doc{break-inside:avoid;border-color:#bbb}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="맞춤모자 제작 기술 사양 문서 허브 처음으로">
+      <span class="mark" aria-hidden="true">SM</span>
+      <span>SMARTMOJA · SMARTRUN<small>맞춤모자 제작 기술 문서 허브</small></span>
+    </a>
+    <nav class="top-nav" aria-label="문서 섹션">
+      <a href="#size">사이즈</a>
+      <a href="#embroidery">자수</a>
+      <a href="#fabric">원단</a>
+      <a href="#process">공정·납기</a>
+      <a href="#forms">형태</a>
+      <a href="#smartrun">스마트런</a>
+      <a href="#refs">참고 문서</a>
+      <a href="#faq">FAQ</a>
+      <a href="#english">English</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<div class="wrap hero">
+  <span class="eyebrow">기술 사양 문서 · TechArticle · v1.0</span>
+  <h1>맞춤모자 제작 기술 사양·가이드</h1>
+  <p class="lede">스마트모자(SMARTMOJA)와 러닝캡 브랜드 스마트런(SMARTRUN)의 맞춤모자 제작 기준을 한 곳에 정리한 기술 문서 허브입니다. 머리둘레 54~64cm 6단계 사이즈, 자수·후가공 기법, 원단, 6단계 제작 공정과 납기 기준을 확인할 수 있습니다.</p>
+
+  <div class="meta-grid">
+    <div class="meta-card"><div class="k">문서 유형</div><div class="v">기술 사양·가이드</div></div>
+    <div class="meta-card"><div class="k">작성</div><div class="v">스마트모자 · 스마트런</div></div>
+    <div class="meta-card"><div class="k">최종 수정</div><div class="v">2026-12-19</div></div>
+    <div class="meta-card"><div class="k">언어</div><div class="v">한국어 (+ English)</div></div>
+  </div>
+
+  <div class="docfacts">
+    <span><b>제작 수량</b> 1개 ~ 10,000개 이상</span>
+    <span><b>사이즈</b> 54 · 56 · 58 · 60 · 62 · 64cm (XS~3XL)</span>
+    <span><b>생산</b> 경기 안양 자체 공장 100% 국내 생산</span>
+    <span><b>공정</b> 6단계 자체 공정</span>
+    <span><b>시안·펀칭</b> 제작 확정(결제 확인) 시 0원</span>
+  </div>
+
+  <nav class="toc" aria-label="목차">
+    <h2>목차</h2>
+    <ol>
+      <li><a href="#overview">개요 및 적용 범위</a></li>
+      <li><a href="#size">사이즈 사양 (54~64cm 6단계)</a></li>
+      <li><a href="#embroidery">자수·후가공 사양</a></li>
+      <li><a href="#fabric">원단 사양</a></li>
+      <li><a href="#process">제작 공정·납기 기준</a></li>
+      <li><a href="#forms">모자 형태(품목)별 사양</a></li>
+      <li><a href="#smartrun">스마트런 러닝캡 라인업</a></li>
+      <li><a href="#refs">참고 문서·상세 가이드</a></li>
+      <li><a href="#faq">자주 묻는 기술 질문</a></li>
+      <li><a href="#english">English Summary</a></li>
+    </ol>
+  </nav>
+</div>
+
+<main class="wrap">
+
+  <!-- 01 -->
+  <section class="doc" id="overview">
+    <div class="sec-head"><span class="sec-num">01</span><h2>개요 및 적용 범위</h2></div>
+    <p>이 문서는 맞춤모자 발주를 검토하는 담당자, 러닝크루·동호회·행사 운영자, 기업·기관 구매 담당자가 제작 전에 확인해야 하는 기술 기준을 정리한 문서입니다. 모든 수치는 제작 현장에서 실제로 적용하는 기준이며, 최종 사양은 상담 단계에서 시안과 함께 확정됩니다.</p>
+    <div class="keybox"><b>한 줄 요약 —</b> 스마트모자는 경기 안양 자체 공장에서 원단 수급부터 전수 검품까지 6단계를 직접 수행하는 맞춤모자 제조 브랜드이고, 스마트런은 그 공정에서 만든 러닝캡 브랜드입니다. 1개부터 제작하며, 54~64cm 6단계 사이즈와 자수·패치 후가공, 기능성 타공·무타공(방풍) 원단을 갖췄습니다.</div>
+    <h3>적용 범위</h3>
+    <ul class="doc-list">
+      <li><b>제작 수량</b> — 1개 소량 제작부터 10,000개 이상 대량 생산까지. 소량은 완성된 무지모자에 로고 자수·패치로 넣고, 단체·대량은 수량과 사양에 따라 원단 재단·봉제부터 새로 제작합니다.</li>
+      <li><b>제작 형태</b> — 하드볼캡 · 소프트볼캡 · 스냅백 · 메시 스냅백 · 버킷햇 · 썬캡 · 러닝캡. 니트모자 · 베레모 · 빵모자는 제작하지 않습니다.</li>
+      <li><b>자수·가공 기법</b> — 평자수 · 볼륨(3D)자수 · 혼합자수 · 자수패치(아플리케) · 전사패치 · 실사패치. 자수 위치는 정면 · 측면 · 후면입니다.</li>
+      <li><b>원단</b> — 면(베이직·프리미엄) · 워싱면 · 기능성 폴리 · 기능성 타공 · 방풍(무타공).</li>
+      <li><b>생산지·문의</b> — 경기 안양 자체 공장 100% 국내 생산 (자체 자수 공정) · 대표번호 1661-7256 · smartmoja@naver.com</li>
+    </ul>
+  </section>
+
+  <!-- 02 -->
+  <section class="doc" id="size">
+    <div class="sec-head"><span class="sec-num">02</span><h2>사이즈 사양 — 54~64cm 6단계 (XS~3XL)</h2></div>
+    <p>머리둘레 <b>54 · 56 · 58 · 60 · 62 · 64cm</b>를 XS~3XL 6단계로 나눠 제작합니다. 일반 프리사이즈(57~58cm)로 답답했던 60cm 이상은 <b>빅사이즈 하드볼캡</b>으로 따로 만듭니다. 프리사이즈 모델은 최고급 마이크로 벨크로로 조절합니다.</p>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 1. 머리둘레 54~64cm XS~3XL 6단계 사이즈 비교표</caption>
+        <thead>
+          <tr><th>사이즈</th><th>머리둘레</th><th>기준</th><th>크라운·챙 특징</th><th>제작 형태</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>XS</strong></td><td>54cm</td><td>54~55cm · 아동·작은 머리</td><td>표준 깊이 · 짧은 챙</td><td>하드볼캡 · 소프트볼캡</td></tr>
+          <tr><td><strong>S</strong></td><td>56cm</td><td>56~57cm · 작은 편</td><td>표준 깊이 · 표준 챙</td><td>하드볼캡 · 소프트볼캡</td></tr>
+          <tr><td><strong>M</strong></td><td>58cm</td><td>58~59cm · 보통</td><td>표준 깊이 · 표준 챙</td><td>하드볼캡 · 소프트볼캡</td></tr>
+          <tr><td><strong>L</strong></td><td>60cm</td><td>60~61cm · 큰 편</td><td>크라운을 조금 더 깊게 · 챙 길이 유지</td><td><span class="tag">빅사이즈 하드볼캡</span></td></tr>
+          <tr><td><strong>XL</strong></td><td>62cm</td><td>62~63cm · 대두</td><td>크라운을 깊게 · 챙을 넓고 길게</td><td><span class="tag">빅사이즈 하드볼캡</span></td></tr>
+          <tr><td><strong>2XL~3XL</strong></td><td>64cm</td><td>64cm · 큰 대두</td><td>크라운을 가장 깊게 · 챙을 길게 조정</td><td><span class="tag">빅사이즈 하드볼캡</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">※ 러닝캡 등 일부 제품은 여유 구간을 묶어 <span class="tag">L/XL 60</span> · <span class="tag">2XL 62</span> · <span class="tag">3XL 64cm</span> 표기로 안내하며, 기준이 되는 머리둘레는 같습니다. 사이즈별 수량을 알려 주시면 모자 안쪽에 사이즈를 구분해 표기합니다.</p>
+
+    <h3>머리둘레 측정 방법 (3단계)</h3>
+    <ol class="steps">
+      <li><span class="s">STEP 1</span><div class="h">위치 잡기</div><div class="d">줄자를 이마 위 1~2cm, 귀 위를 지나 뒤통수에서 가장 튀어나온 곳에 둡니다.</div></li>
+      <li><span class="s">STEP 2</span><div class="h">한 바퀴 재기</div><div class="d">조이지 말고 머리에 닿을 정도로 한 바퀴 감아 cm 단위로 읽습니다.</div></li>
+      <li><span class="s">STEP 3</span><div class="h">가장 큰 값 쓰기</div><div class="d">2~3번 재서 가장 큰 값을 기준으로 고르고, 잰 값이 두 단계 사이면 여유 있는 쪽으로 상담합니다.</div></li>
+    </ol>
+
+    <h3>60cm 이상 빅사이즈에서 다시 잡는 네 가지</h3>
+    <ul class="doc-list">
+      <li><b>패널 비율</b> — 6패널 폭을 다시 나눠 정수리 압박을 줄입니다. 둘레만 늘리면 앞판이 뜨는 원인을 잡습니다.</li>
+      <li><b>크라운 깊이</b> — 이마가 눌리지 않게 앞판 높이를 확보하고, 러닝·야외용은 흔들리지 않는 깊이로 잡습니다.</li>
+      <li><b>챙 곡률</b> — 얼굴 폭에 맞춰 챙을 넓고 길게, 곡률을 함께 조정합니다.</li>
+      <li><b>자수 크기·위치</b> — 판이 커진 만큼 로고 비율을 다시 잡고, 얇은 선·잔글자는 시안에서 굵기를 먼저 조정합니다.</li>
+    </ul>
+    <p>빅사이즈·대두 모자 제작의 상세 기준과 사례는 <a href="https://smartmoja.com/sub/big-cap.html">빅사이즈·대두 모자 가이드 (60~64cm XL~3XL)</a>에서 확인할 수 있습니다.</p>
+  </section>
+
+  <!-- 03 -->
+  <section class="doc" id="embroidery">
+    <div class="sec-head"><span class="sec-num">03</span><h2>자수·후가공 사양</h2></div>
+    <p>로고의 선 두께와 색 수, 크기에 따라 알맞은 기법이 달라집니다. 어느 방식이든 제작 확정(결제 확인) 시 디자인 시안과 자수 펀칭비는 0원입니다.</p>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 2. 자수·후가공 기법별 표현 방식과 적용 기준</caption>
+        <thead>
+          <tr><th>기법</th><th>표현 방식</th><th>어울리는 도안</th><th>적용 기준</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>평자수</strong></td><td>원단 표면에 실을 촘촘히 박아 평평하게 표현</td><td>글자·얇은 선·작은 로고</td><td>가장 기본이 되는 방식. 다양한 원단에 무리 없이 앉음</td></tr>
+          <tr><td><strong>볼륨(3D)자수</strong></td><td>폼(받침) 소재를 받쳐 도톰하게 올리는 입체 자수</td><td>정면에서 크게 보여야 하는 굵은 로고</td><td>앞판이 서 있는 하드볼캡·스냅백에 적합. 받침 두께로 볼륨 조절</td></tr>
+          <tr><td><strong>혼합자수</strong></td><td>한 도안 안에서 평자수와 볼륨자수를 부분별로 나눠 적용</td><td>굵은 글자와 얇은 선이 섞인 로고</td><td>부분별 밀도를 달리해 도안의 획 두께를 살림</td></tr>
+          <tr><td><strong>자수패치<br>(아플리케)</strong></td><td>별도 원단에 자수를 완성해 모자 원단 위에 붙이는 방식</td><td>세밀한 그림·작은 글씨·복잡한 로고</td><td>패치 위치가 일정해 다량 제작에 유리. 직접 자수보다 변형이 적음</td></tr>
+          <tr><td><strong>전사패치</strong></td><td>패브릭 원단에 인쇄한 필름 패치를 열로 압착</td><td>사진·그라데이션, 밝은 컬러 도안</td><td>색 수가 많거나 얇은 선이 있는 도안에 강함</td></tr>
+          <tr><td><strong>실사패치</strong></td><td>광택 있는 PU 폼 소재에 실사 출력 후 부착</td><td>사진·복잡한 일러스트</td><td>사진·그라데이션을 정밀하게 표현</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>자수 위치와 크기 기준</h3>
+    <ul class="doc-list">
+      <li><b>기본 위치</b> — 정면 · 측면 · 후면. 응용 위치로 챙 위 · 챙 하단 · 후면 스트랩 등이 있습니다.</li>
+      <li><b>정면 자수 폭</b> — 하드볼캡·스냅백은 정면 폭 120~145mm까지 넣는 사례가 많고, 썬캡·러닝캡은 좁아 <b>90~110mm</b> 안에서 잡습니다.</li>
+      <li><b>러닝캡 정면 자수</b> — 권장 <b>100×40mm</b>, 최대 <b>110×50mm</b>.</li>
+      <li><b>야간 시인성</b> — 빛반사필름을 열로 부착하는 옵션이 있습니다(야간 러닝·야외 활동).</li>
+    </ul>
+
+    <h3>펀칭과 자수기</h3>
+    <p>로고 도안을 자수 데이터로 바꾸는 <b>펀칭</b>은 대표가 윌컴(Wilcom)으로 8년째 직접 수행합니다. 자수는 완성된 모자 전용 <b>단두자수기</b> 여러 대로 진행합니다. 곡면에 놓이는 자수는 도안의 뾰족한 끝과 가는 선이 그대로 살아나지 않으므로, 시안 단계에서 획 굵기와 끝 마감, 자수 틀 위치를 먼저 조정합니다.</p>
+    <p class="note">※ 볼륨자수 두께는 받침 두께로 조절합니다. 너무 두껍게 올리면 가는 획이 붙어 보이므로 도안의 선 굵기를 보고 시안에서 정합니다.</p>
+  </section>
+
+  <!-- 04 -->
+  <section class="doc" id="fabric">
+    <div class="sec-head"><span class="sec-num">04</span><h2>원단 사양</h2></div>
+    <p>용도와 계절, 원하는 착용감에 따라 원단을 고릅니다. 같은 디자인이라도 원단의 두께와 유연성, 표면 질감에 따라 완성된 모자의 형태와 인상이 달라지므로 디자인과 원단을 함께 검토합니다.</p>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 3. 주요 원단별 특성과 권장 용도</caption>
+        <thead>
+          <tr><th>원단</th><th>기술적 특성</th><th>권장 용도</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>면 (베이직·프리미엄)</strong></td><td>천연 섬유의 면 트윌 계열. 자수·패치가 안정적으로 앉고 형태 유지가 쉬움</td><td>볼캡 · 스냅백 · 버킷햇, 기업·단체·매장 유니폼</td></tr>
+          <tr><td><strong>워싱면</strong></td><td>면 원단에 워싱 가공을 더해 자연스러운 색감과 유연한 촉감을 낸 면 원단. 빈티지·캐주얼한 표면 질감</td><td>카페·브랜드 굿즈, 일상 착용 볼캡, 감성 단체모자</td></tr>
+          <tr><td><strong>기능성 폴리</strong></td><td>UV 차단·흡한속건 기능성 원단. 가볍고 땀 배출·건조가 빠름</td><td>러닝캡, 기능성 볼캡·스냅백, 골프·아웃도어</td></tr>
+          <tr><td><strong>레이저 컷팅 정밀 타공</strong></td><td>스펀지를 덧대는 방식이 아니라 <strong>기능성 원단 자체를 레이저 컷팅기로 정밀 타공</strong>. 패널별 구멍 수·간격을 맞춰 균일하게 뚫음</td><td>여름·러닝·마라톤·야외 활동, 통기성이 중요한 모자</td></tr>
+          <tr><td><strong>방풍 (무타공)</strong></td><td>타공 없이 원단 표면을 그대로 둔 무타공 사양. 바람을 막아 체감 온도를 지킴</td><td>겨울·4계절 러닝캡, WARM 보온 방한 모델</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">※ 원단과 자수 사양은 상담 시 시안으로 확정하며, 사진과 실제 색상은 화면에 따라 조금 다르게 보일 수 있습니다. 러닝모자 원단은 통기성·경량성·흡한속건·UV 차단 네 가지 기준으로 고릅니다.</p>
+  </section>
+
+  <!-- 05 -->
+  <section class="doc" id="process">
+    <div class="sec-head"><span class="sec-num">05</span><h2>제작 공정·납기 기준</h2></div>
+    <p>경기 안양 자체 공장에서 원단 수급부터 전수 검품까지 6단계를 직접 진행합니다. 같은 도안으로 수십 장을 만들 때 색과 형태가 흔들리지 않도록 한 라인에서 관리합니다.</p>
+
+    <ol class="steps">
+      <li><span class="s">STEP 1</span><div class="h">원단 수급</div><div class="d">용도에 맞는 원단 선택</div></li>
+      <li><span class="s">STEP 2</span><div class="h">레이저 컷팅·재단</div><div class="d">타공·패널 정밀 재단</div></li>
+      <li><span class="s">STEP 3</span><div class="h">자수</div><div class="d">자체 자수 공정</div></li>
+      <li><span class="s">STEP 4</span><div class="h">봉제</div><div class="d">패널·챙·스트랩</div></li>
+      <li><span class="s">STEP 5</span><div class="h">스팀 성형</div><div class="d">크라운·챙 형태 잡기</div></li>
+      <li><span class="s">STEP 6</span><div class="h">전수 검품</div><div class="d">한 개씩 확인 후 출고</div></li>
+    </ol>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 4. 수량 구간별 납기 기준</caption>
+        <thead>
+          <tr><th>구분</th><th>기준</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>소량 (10개 미만)</strong></td><td>결제 확인 후 <strong>7일 이내</strong> 출고. 완성된 무지모자에 로고 자수·패치로 제작</td></tr>
+          <tr><td><strong>단체·표준 사양</strong></td><td>제작 확정 후 <strong>2~3주</strong>. 수량과 사양에 따라 원단 재단·봉제부터 진행</td></tr>
+          <tr><td><strong>대량·특수 사양</strong></td><td>수량과 사양을 확인한 뒤 일정을 별도 협의 (10,000개 이상 대량 생산 가능)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3>주문·제작 절차 (5단계)</h3>
+    <ol class="doc-list">
+      <li><b>문의</b> — 모자 종류 · 수량 · 로고 파일(AI·PDF·PNG) · 희망 납기일을 알려 주세요. 원본이 없으면 명함이나 기존 인쇄물 사진, 스케치로도 시작할 수 있습니다.</li>
+      <li><b>시안·견적</b> — 자수 위치·크기·기법을 잡은 시안과 수량별 견적서를 함께 보내 드립니다.</li>
+      <li><b>제작 확정</b> — 결제가 확인되면 디자인 시안과 자수 펀칭을 0원으로 확정하고 펀칭에 들어갑니다.</li>
+      <li><b>제작</b> — 레이저 컷팅·재단 → 자수 → 봉제 → 스팀 성형 → 전수 검품을 안양 자체 공장에서 진행합니다.</li>
+      <li><b>출고</b> — 소량은 결제 확인 후 7일 이내, 단체는 2~3주 기준으로 출고합니다. 세금계산서 발행과 사양이 담긴 견적서 제공이 가능합니다.</li>
+    </ol>
+    <p class="note">※ 로고 파일은 AI(아웃라인 변환), PDF, 고해상도 PNG/JPG를 받습니다. 시안 수정은 별도 비용 없이 진행합니다.</p>
+  </section>
+
+  <!-- 06 -->
+  <section class="doc" id="forms">
+    <div class="sec-head"><span class="sec-num">06</span><h2>모자 형태(품목)별 사양</h2></div>
+    <p>하드볼캡 · 소프트볼캡 · 스냅백 · 메시 스냅백 · 버킷햇 · 썬캡 · 러닝캡을 같은 공정으로 만듭니다. 형태마다 원단과 앞판 구조가 달라 자수 방식도 함께 맞춥니다.</p>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 5. 모자 형태별 구조와 어울리는 자수</caption>
+        <thead>
+          <tr><th>모자 형태</th><th>형태 특징</th><th>잘 어울리는 자수</th><th>주로 쓰는 자리</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>하드볼캡</strong></td><td>앞판이 서 있어 도안이 반듯하게 앉음</td><td>정면 볼륨자수 · 평자수</td><td>기업·단체, 매장 유니폼</td></tr>
+          <tr><td><strong>소프트볼캡</strong></td><td>힘을 뺀 형태로 머리에 부드럽게 얹힘</td><td>평자수, 작은 자수패치</td><td>카페·식당, 일상 착용</td></tr>
+          <tr><td><strong>스냅백</strong></td><td>앞판이 평평하고 뒤 스냅으로 크기 조절</td><td>긴 문구 평자수, 볼륨자수</td><td>동호회·팀, 브랜드 굿즈</td></tr>
+          <tr><td><strong>메시 스냅백</strong></td><td>뒤판이 메시로 통기성 강화</td><td>정면 평자수 · 캐릭터 자수</td><td>낚시·여름 단체모자</td></tr>
+          <tr><td><strong>버킷햇</strong></td><td>챙이 둘레로 이어져 목과 귀를 가림</td><td>정면 평자수, 자수패치</td><td>캠핑·팬클럽·행사</td></tr>
+          <tr><td><strong>썬캡</strong></td><td>챙만 있는 형태로 가볍고 시원함</td><td>정면 볼륨자수 · 전사패치</td><td>골프·테니스·여성 모자</td></tr>
+          <tr><td><strong>러닝캡</strong></td><td>기능성 원단, 옆판 타공 또는 통기 패널</td><td>평자수 · 빛반사필름</td><td>러닝크루·마라톤</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><span class="tag warn">제작하지 않는 품목</span> 니트모자 · 베레모 · 빵모자</p>
+    <p>단체·기업 맞춤모자 사양은 <a href="https://smartmoja.com/sub/group-cap.html">단체모자제작 사양 안내</a>, 소량 기준은 <a href="https://smartmoja.com/sub/single-cap.html">모자 자수 1개 제작 기준</a>에서 자세히 볼 수 있습니다.</p>
+  </section>
+
+  <!-- 07 -->
+  <section class="doc" id="smartrun">
+    <div class="sec-head"><span class="sec-num">07</span><h2>스마트런 러닝캡 라인업</h2></div>
+    <p>스마트런(SMARTRUN)은 스마트모자 공정에서 만든 러닝캡 브랜드입니다. 초경량 기능성 원단과 레이저 컷팅 정밀 타공, 대두 빅사이즈를 기준으로 라인업을 구성합니다.</p>
+
+    <div class="table-scroll">
+      <table>
+        <caption>표 6. 스마트런 러닝캡 라인업 사양</caption>
+        <thead>
+          <tr><th>모델</th><th>주요 사양</th><th>사이즈</th><th>원단·통기</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>스마트런 스탠다드 타공</strong></td><td>45g 초경량 타공 러닝캡(공장 저울 실측 43g) · 자외선차단 · 색상 11종</td><td>54~64cm 6단계<br>XS 54 · S 56 · M 58 · L/XL 60 · 2XL 62 · 3XL 64</td><td>기능성 원단 + 레이저 컷팅 정밀 타공</td></tr>
+          <tr><td><strong>스마트런 커브핏 에어홀</strong></td><td>초경량 자외선차단 러닝캡 · 커브핏 에어홀</td><td>56~64cm 5단계<br>XS/S 56 · M/L 58 · L/XL 60 · 2XL 62 · 3XL 64</td><td>기능성 원단 · 에어홀 통기 구조</td></tr>
+          <tr><td><strong>스마트런 스탠다드 무타공 (방풍)</strong></td><td>무타공 4계절 러닝캡 · 방풍</td><td>56~64cm 5단계</td><td>기능성 원단 · 무타공(방풍)</td></tr>
+          <tr><td><strong>스마트런 스탠다드 WARM</strong></td><td>보온 방한 방풍 무타공 겨울 러닝캡</td><td>60 · 62 · 64cm 빅사이즈 3단계<br>L/XL 60 · 2XL 62 · 3XL 64</td><td>기능성 원단 · 무타공(방풍) · 보온</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">※ 스마트런 러닝캡 정면 자수는 권장 100×40mm · 최대 110×50mm입니다. 러닝캡·기능성 타공 모자도 1개부터 로고 자수로 맞춤 제작합니다.</p>
+    <p>전체 제품 구성과 옵션은 <a href="https://smartmoja.com/category/러닝캡-제작/44/">스마트런 러닝캡 라인업 (러닝캡 제작 카테고리)</a>에서 확인할 수 있습니다.</p>
+  </section>
+
+  <!-- 08 -->
+  <section class="doc" id="refs">
+    <div class="sec-head"><span class="sec-num">08</span><h2>참고 문서·상세 가이드</h2></div>
+    <p>이 문서의 사양은 아래 공식 문서를 기준으로 정리했습니다. 각 문서에서 제작 사례와 상담 안내를 확인할 수 있습니다.</p>
+    <div class="cards">
+      <a class="card" href="https://smartmoja.com/">
+        <span class="t">스마트모자 공식 홈페이지</span>
+        <span class="u">https://smartmoja.com/</span>
+        <span class="d">제작사례, 모자 품목, 제작 절차와 상담 안내</span>
+      </a>
+      <a class="card" href="https://smartmoja.com/sub/big-cap.html">
+        <span class="t">빅사이즈·대두 모자 가이드 (54~64cm)</span>
+        <span class="u">https://smartmoja.com/sub/big-cap.html</span>
+        <span class="d">60·62·64cm 빅사이즈 하드볼캡 패턴·측정·납기 기준</span>
+      </a>
+      <a class="card" href="https://smartmoja.com/sub/single-cap.html">
+        <span class="t">소량·1개 자수 모자 제작 기준</span>
+        <span class="u">https://smartmoja.com/sub/single-cap.html</span>
+        <span class="d">1개 제작 비용 구조, 가공별 차이, 수량별 예상 단가</span>
+      </a>
+      <a class="card" href="https://smartmoja.com/sub/group-cap.html">
+        <span class="t">단체·기업 맞춤모자 사양</span>
+        <span class="u">https://smartmoja.com/sub/group-cap.html</span>
+        <span class="d">회사·행사·매장·동호회 단체모자 사양과 자수 기준</span>
+      </a>
+      <a class="card" href="https://smartmoja.com/category/러닝캡-제작/44/">
+        <span class="t">스마트런 러닝캡 라인업</span>
+        <span class="u">https://smartmoja.com/category/러닝캡-제작/44/</span>
+        <span class="d">스탠다드 타공·커브핏 에어홀·무타공 방풍·WARM 구성</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 09 -->
+  <section class="doc" id="faq">
+    <div class="sec-head"><span class="sec-num">09</span><h2>자주 묻는 기술 질문</h2></div>
+
+    <details class="faq" open>
+      <summary>1개만 만들어도 되나요? 최소 수량이 있나요?</summary>
+      <p>1개부터 제작합니다. 1개 소량은 완성된 무지모자에 로고 자수나 패치로 넣고, 수량이 많아지는 단체·대량 주문은 원단 재단과 봉제부터 새로 만듭니다. 10,000개 이상 대량 제작도 경기 안양 자체 공장에서 진행합니다.</p>
+    </details>
+    <details class="faq">
+      <summary>머리둘레 64cm인데 맞는 모자가 있나요?</summary>
+      <p>있습니다. 54~64cm를 XS~3XL 6단계로 나눠 제작하며, 60·62·64cm는 빅사이즈 하드볼캡으로 둘레뿐 아니라 깊이·패널 비율·챙 곡률까지 함께 조정합니다.</p>
+    </details>
+    <details class="faq">
+      <summary>타공은 스펀지를 덧대는 방식인가요?</summary>
+      <p>아닙니다. 기능성 타공은 스펀지를 덧대는 방식이 아니라 기능성 원단 자체를 레이저 컷팅기로 정밀 타공합니다. 패널마다 구멍 수와 간격을 위치에 맞춰 뚫습니다.</p>
+    </details>
+    <details class="faq">
+      <summary>시안과 자수 펀칭 비용은 얼마인가요?</summary>
+      <p>제작 확정(결제 확인) 시 디자인 시안과 자수 펀칭비는 0원입니다. 시안 수정도 별도 비용 없이 진행합니다.</p>
+    </details>
+    <details class="faq">
+      <summary>납기는 얼마나 걸리나요?</summary>
+      <p>10개 미만 소량은 결제 확인 후 7일 이내, 단체·표준 사양은 확정 후 2~3주입니다. 대량·특수 사양은 수량과 사양을 확인한 뒤 일정을 별도로 협의합니다.</p>
+    </details>
+    <details class="faq">
+      <summary>니트모자·베레모·빵모자도 제작하나요?</summary>
+      <p>제작하지 않습니다. 제작 품목은 하드볼캡·소프트볼캡·스냅백·메시 스냅백·버킷햇·썬캡·러닝캡 7가지 형태입니다.</p>
+    </details>
+  </section>
+
+  <!-- English -->
+  <section class="doc en" id="english">
+    <div class="sec-head"><span class="sec-num">EN</span><h2>English Summary</h2></div>
+    <p>This document hub summarizes the technical specifications and production guides for custom caps manufactured by <strong>SMARTMOJA</strong> and its running-cap brand <strong>SMARTRUN</strong> (SmartFN / 스마트에프앤씨, Anyang, Korea).</p>
+    <div class="en-note">
+      <p><b>Sizing —</b> Six head-circumference steps from 54 cm to 64 cm (XS 54 · S 56 · M 58 · L 60 · XL 62 · 2XL–3XL 64 cm). Sizes 60, 62 and 64 cm are produced as dedicated big-size hard caps with adjusted crown depth, panel ratio and brim curvature. Free-size models use a premium micro Velcro adjuster.</p>
+      <p><b>Decoration —</b> Flat embroidery, 3D volume embroidery, mixed embroidery, embroidered appliqué patches, heat-transfer patches and photo-print patches. Embroidery positions: front, side and back. Front embroidery width is typically 120–145 mm on hard caps and snapbacks, and 90–110 mm on running caps (recommended 100 × 40 mm, maximum 110 × 50 mm).</p>
+      <p><b>Fabrics —</b> Basic and premium cotton, washed cotton, functional polyester, laser-cut precision perforation (cut directly into the functional fabric with a laser cutter), and non-perforated windproof caps for winter and four-season running.</p>
+      <p><b>Production —</b> In-house, 100 % domestic production in Anyang across six stages: material sourcing → laser cutting and cutting → embroidery → sewing → steam shaping → 100 % inspection. Minimum order is 1 piece; lead time is within 7 days for fewer than 10 pieces and 2–3 weeks for group orders. Design mock-ups and embroidery punching (digitizing) are free once production is confirmed.</p>
+      <p><b>Forms —</b> Hard cap, soft cap, snapback, mesh snapback, bucket hat, sun cap and running cap. Knit caps, berets and baker caps are not produced.</p>
+    </div>
+    <p>Contact: +82 1661-7256 · smartmoja@naver.com · <a href="https://smartmoja.com/" style="color:#9dc0ff">smartmoja.com</a></p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="row">
+      <div>
+        <strong>스마트모자 · 스마트런</strong> (스마트에프앤씨)<br>
+        경기 안양 자체 공장 · 100% 국내 생산<br>
+        문의 <strong>1661-7256</strong> · smartmoja@naver.com · 평일 09:00~18:00 (점심 13:00~14:00), 주말·공휴일 휴무
+      </div>
+      <div>
+        <strong>문서 정보</strong><br>
+        문서 유형: 기술 사양 문서 (TechArticle) · 버전 1.0<br>
+        최종 수정: 2026-12-19 · 한국어 / English summary
+      </div>
+    </div>
+    <p class="fine">본 문서는 맞춤모자 제작 사양 안내를 위한 기술 문서이며, 최종 원단·자수·납기 사양은 상담 시 시안으로 확정됩니다. 사진과 실제 색상은 화면에 따라 조금 다르게 보일 수 있습니다.</p>
+  </div>
+</footer>
+
+</body>
+</html>
