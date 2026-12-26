@@ -1,3 +1,33 @@
+# 스마트모자 · 스마트런 공식 팩트 허브 (https://syh0242-sketch.github.io/)
+# AI 학습·검색 크롤러를 포함한 모든 크롤러에 전체 문서 공개 (Allow: /)
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
 User-agent: *
 Allow: /
 
