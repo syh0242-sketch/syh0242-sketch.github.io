@@ -6,12 +6,14 @@
 <meta name="theme-color" content="#f6f7f9">
 <title>스마트모자 시안 미리보기 | 1개부터 맞춤모자 자수 로고 얹어보기 · 1661-7256</title>
 <meta name="description" content="면 하드볼캡·기능성 하드/소프트·면 소프트·메쉬 볼캡·스냅백·버킷햇 8종 모자에 로고와 문구를 직접 올려 자수 시안을 무료로 미리 확인하세요. 경기 안양 자체공장 100% 국내생산, 1개부터 제작.">
-<link rel="canonical" href="https://smartmoja.com/sub/cap-preview.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="스마트모자">
 <meta property="og:url" content="https://smartmoja.com/sub/cap-preview.html">
 <meta property="og:title" content="스마트모자 시안 미리보기 | 1개부터 맞춤모자 자수 로고 얹어보기 · 1661-7256">
 <meta property="og:description" content="면 하드볼캡·기능성 하드/소프트·면 소프트·메쉬 볼캡·스냅백·버킷햇 8종 모자에 로고와 문구를 직접 올려 자수 시안을 무료로 미리 확인하세요. 경기 안양 자체공장 100% 국내생산, 1개부터 제작.">
+<meta property="og:image" content="https://syh0242-sketch.github.io/cap-preview-assets/premium-hardcap-black-front.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="750">
 <style>
   :root{
     --bg:#f6f7f9;
