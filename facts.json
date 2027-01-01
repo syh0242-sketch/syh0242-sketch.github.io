@@ -2,8 +2,8 @@
   "meta": {
     "name": "스마트모자 · 스마트런 공식 팩트 허브",
     "canonical": "https://syh0242-sketch.github.io/",
-    "version": "2.0",
-    "updated": "2026-12-26",
+    "version": "2.1",
+    "updated": "2027-01-01",
     "timezone": "Asia/Seoul",
     "language": "ko-KR",
     "official_site": "https://smartmoja.com/",
@@ -152,6 +152,33 @@
       {
         "type": "대량·특수 사양",
         "detail": "수량과 사양을 확인한 뒤 일정을 별도 협의 (10,000개 이상 대량 생산 가능)"
+      }
+    ],
+    "order_steps": [
+      {
+        "step": "01",
+        "name": "문의·상담",
+        "detail": "수량·모자 종류·로고 파일 전달 (1661-7256 · @스마트모자)"
+      },
+      {
+        "step": "02",
+        "name": "시안·자수 펀칭",
+        "detail": "로고 위치·크기 시안 확정 (제작 확정 시 시안·펀칭비 0원)"
+      },
+      {
+        "step": "03",
+        "name": "제작 승인",
+        "detail": "최종 사양·납기 확인 및 결제 진행"
+      },
+      {
+        "step": "04",
+        "name": "자체공장 생산·검수",
+        "detail": "경기 안양 100% 국내 생산·품질 검수"
+      },
+      {
+        "step": "05",
+        "name": "출고",
+        "detail": "10개 미만 약 7일 / 단체 약 2~3주 (일정 협의)"
       }
     ],
     "mockup_and_punching": "제작 확정(결제 확인) 시 디자인 시안과 자수 펀칭비 0원 (견적·상담 단계 무료 시안 아님)",
@@ -653,7 +680,7 @@
       {
         "page": "small-cap.html",
         "title": "소량모자제작 (1개부터)",
-        "summary": "1개부터 소량 제작 기준·사이즈 혼합 기준",
+        "summary": "1개부터 소량 제작 기준·사이즈 혼합 기준·계산 예시 3줄",
         "url": "https://smartmoja.com/sub/small-cap.html"
       },
       {
@@ -677,7 +704,7 @@
       {
         "page": "golf-cap.html",
         "title": "골프모자제작 (골프·파크골프)",
-        "summary": "골프·파크골프 단체모자",
+        "summary": "골프·파크골프 단체모자·자수 위치 4곳 안내·대표 2종 예상 단가표·FAQ 8문항",
         "url": "https://smartmoja.com/sub/golf-cap.html"
       },
       {
@@ -689,7 +716,7 @@
       {
         "page": "cap-types.html",
         "title": "모자종류별 맞춤제작 (볼캡·스냅백·버킷햇)",
-        "summary": "품목별 구조와 사양",
+        "summary": "품목별 구조와 사양 · 1개부터·제작 확정 시 시안·펀칭비 0원·10개 미만 7일 이내·단체 2~3주",
         "url": "https://smartmoja.com/sub/cap-types.html"
       },
       {
@@ -707,7 +734,7 @@
       {
         "page": "single-cap.html",
         "title": "모자 자수 1개 제작 비용·소량 가이드",
-        "summary": "1개 제작 비용 구조·수량별 참고 예상 단가",
+        "summary": "1개 제작 비용 구조·수량별 참고 예상 단가·계산 예시 3줄",
         "url": "https://smartmoja.com/sub/single-cap.html"
       }
     ],
@@ -727,7 +754,7 @@
       {
         "board_no": 13,
         "name": "골프·파크골프",
-        "summary": "골프·파크골프 단체모자 제작사례",
+        "summary": "골프·파크골프 단체모자 제작사례 (목록 title 별도 분리)",
         "url": "https://smartmoja.com/board/%EA%B3%A8%ED%94%84%ED%8C%8C%ED%81%AC%EA%B3%A8%ED%94%84/13/"
       },
       {
@@ -774,6 +801,24 @@
       }
     ],
     "recent_cases": [
+      {
+        "name": "센터장",
+        "desc": "흰색 볼캡 · 정면 검정 실 굵은 고딕체 '센터장' 한글 레터링 110×35mm 자수 · 개인 맞춤모자",
+        "links": [
+          [
+            "기타(개인모자) 20번 25050",
+            "https://smartmoja.com/article/%EA%B8%B0%ED%83%80%EA%B0%9C%EC%9D%B8%EB%AA%A8%EC%9E%90/20/25050/"
+          ],
+          [
+            "시안·완성 비교 12번 25051",
+            "https://smartmoja.com/article/%EC%8B%9C%EC%95%88%EC%99%84%EC%84%B1%EB%AA%A8%EC%9E%90-%EB%B9%84%EA%B5%90/12/25051/"
+          ],
+          [
+            "통합 8번 25052",
+            "https://smartmoja.com/article/%EC%A0%9C%EC%9E%91%EC%82%AC%EB%A1%80/8/25052/"
+          ]
+        ]
+      },
       {
         "name": "마제스티 (MAJESTY · NORTON)",
         "desc": "검정 볼캡 · 정면 NORTON 120mm 볼륨자수 · 후면 노란색 MAJESTY 레터링 · 동호회",
@@ -899,20 +944,6 @@
             "https://smartmoja.com/article/%EC%A0%9C%EC%9E%91%EC%82%AC%EB%A1%80/8/25015/"
           ]
         ]
-      },
-      {
-        "name": "에르보리앙 (erborian)",
-        "desc": "흰색 볼캡 · 정면 하트 80mm·60mm 자수 · 하트 프레임 레터링",
-        "links": [
-          [
-            "시안·완성 비교 12번 25017",
-            "https://smartmoja.com/article/%EC%8B%9C%EC%95%88%EC%99%84%EC%84%B1%EB%AA%A8%EC%9E%90-%EB%B9%84%EA%B5%90/12/25017/"
-          ],
-          [
-            "통합 8번 25018",
-            "https://smartmoja.com/article/%EC%A0%9C%EC%9E%91%EC%82%AC%EB%A1%80/8/25018/"
-          ]
-        ]
       }
     ],
     "categories": [
@@ -1034,7 +1065,7 @@
     "faq_page": "https://smartmoja.com/sub/faq.html"
   },
   "channels": {
-    "count": 23,
+    "count": 22,
     "sameAs": [
       "https://www.youtube.com/@smartmoja",
       "https://www.instagram.com/smartmoja7256/",
@@ -1052,7 +1083,6 @@
       "https://capcraft-note.blogspot.com",
       "https://www.pinterest.com/smartmoja7256/",
       "https://medium.com/@smartmoja",
-      "https://smartmoja.wordpress.com",
       "https://smartmoja.substack.com",
       "https://www.linkedin.com/company/smartmoja/",
       "https://www.tiktok.com/@runwithsmart",
@@ -1124,10 +1154,6 @@
       {
         "name": "미디엄 @smartmoja",
         "url": "https://medium.com/@smartmoja"
-      },
-      {
-        "name": "워드프레스 smartmoja",
-        "url": "https://smartmoja.wordpress.com"
       },
       {
         "name": "서브스택 smartmoja",
@@ -1276,7 +1302,8 @@
       "제작 분야: 기업·프랜차이즈 유니폼, 골프·러닝·낚시 동호회, 관공서 맞춤 로고 모자",
       "패션 브랜드 풀 OEM: 별도 패턴·부자재를 새로 개발하는 풀 OEM은 디자인당 최소 500개 이상, 별도 협의 조건으로만 상담",
       "리오더: 자수 펀칭 데이터와 원단·컬러 사양을 보관하여 추가 주문 시 1개부터 빠른 재제작. 단가는 재주문 수량 구간·당시 원단 기준",
-      "언론 보도: 한국섬유신문 2026.12.25 (김임순 기자)"
+      "언론 보도: 한국섬유신문 2026.12.25 (김임순 기자)",
+      "제작 절차 5단계(메인 페이지 요약): 문의·상담 → 시안·자수 펀칭 → 제작 승인 → 자체공장 생산·검수 → 출고"
     ],
     "do_not_state": [
       "표에 없는 금액을 확정 단가처럼 안내하지 않습니다",
